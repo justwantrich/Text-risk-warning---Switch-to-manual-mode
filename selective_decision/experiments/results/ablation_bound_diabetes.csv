@@ -1,0 +1,4 @@
+method,violation_rate,valid,mean_coverage,median_coverage,mean_risk,abstain_all_rate,cert_rate,n_trials
+LtT,0.0,True,0.0,0.0,,1.0,0.0,40
+LtT[hoeffding],0.0,True,0.0,0.0,,1.0,0.0,40
+LtT[bentkus],0.0,True,0.0,0.0,,1.0,0.0,40

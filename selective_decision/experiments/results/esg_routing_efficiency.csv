@@ -1,0 +1,3 @@
+policy,answer_rate,model_review_rate,human_rate,selective_risk,gamma
+contestability_aware,0.628,0.24,0.132,0.07214905227459904,0.009207412404916609
+magnitude_abstention,0.628,0.0,0.372,0.07214905227459904,nan

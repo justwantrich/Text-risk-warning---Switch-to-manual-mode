@@ -1,0 +1,46 @@
+{
+  "builder_name": "parquet",
+  "citation": "",
+  "config_name": "default",
+  "dataset_name": "esg",
+  "dataset_size": 775852,
+  "description": "",
+  "download_size": 435653,
+  "features": {
+    "text": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "label": {
+      "dtype": "int64",
+      "_type": "Value"
+    },
+    "label_text": {
+      "dtype": "string",
+      "_type": "Value"
+    }
+  },
+  "homepage": "",
+  "license": "",
+  "size_in_bytes": 1211505,
+  "splits": {
+    "train": {
+      "name": "train",
+      "num_bytes": 580538,
+      "num_examples": 3000,
+      "dataset_name": "esg"
+    },
+    "test": {
+      "name": "test",
+      "num_bytes": 195314,
+      "num_examples": 1000,
+      "dataset_name": "esg"
+    }
+  },
+  "version": {
+    "version_str": "0.0.0",
+    "major": 0,
+    "minor": 0,
+    "patch": 0
+  }
+}

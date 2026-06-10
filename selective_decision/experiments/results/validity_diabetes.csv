@@ -1,0 +1,6 @@
+method,violation_rate,valid,mean_coverage,median_coverage,mean_risk,abstain_all_rate,cert_rate,n_trials
+FullCoverage,1.0,False,1.0,1.0,0.2915,0.0,0.0,40
+RandomAbstention,0.0,True,0.0,0.0,,1.0,0.0,40
+SplitConformal,1.0,False,0.9064999999999998,0.91,0.2678016347313317,0.0,0.0,40
+EmpiricalQuantile,0.15,False,0.008,0.0,0.5,0.85,0.0,40
+LtT,0.0,True,0.0,0.0,,1.0,0.0,40

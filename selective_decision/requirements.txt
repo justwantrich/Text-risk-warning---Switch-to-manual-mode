@@ -1,0 +1,32 @@
+# --- core (required) -------------------------------------------------------
+numpy>=1.24
+scipy>=1.10
+scikit-learn>=1.3
+
+# --- conformal prediction / uncertainty (recommended) ----------------------
+# MAPIE: scikit-learn-contrib distribution-free UQ (intervals + risk control)
+MAPIE>=1.0.0
+# crepes: conformal regressors & predictive systems (Mondrian / normalized)
+crepes>=0.7.0
+
+# --- calibration diagnostics (optional) ------------------------------------
+netcal>=1.3.5
+uncertainty-toolbox>=0.1.1
+
+# --- time-series forecasting backbones (optional) --------------------------
+# Nixtla stack adds ARIMA/ETS/ML forecasters with built-in conformal intervals
+statsforecast>=1.7
+mlforecast>=0.13
+
+# --- LLM uncertainty path (optional; heavy) --------------------------------
+# Uncomment to enable the semantic-entropy / LM-Polygraph text path.
+# lm-polygraph>=0.4.0
+# transformers>=4.44
+# torch>=2.2
+
+# --- experiments (tables & figures) ----------------------------------------
+pandas>=2.0
+matplotlib>=3.7
+
+# --- dev -------------------------------------------------------------------
+pytest>=7.0
